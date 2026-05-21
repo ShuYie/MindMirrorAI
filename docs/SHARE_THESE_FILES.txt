@@ -1,0 +1,25 @@
+📦 MindMirror AI - Member 1 Package
+====================================
+
+Share these files with your team:
+
+REQUIRED FILES (Must share):
+✅ mindmirror_final.py          - Main detection script
+✅ member1_final.py              - Simulation mode (backup)
+✅ requirements.txt              - Dependencies
+✅ README_FOR_TEAM.md            - Setup instructions
+
+OPTIONAL FILES (Nice to have):
+⭐ test_lighting.py              - Test if lighting works
+⭐ emotion_result.txt            - Example output file
+
+HOW TO SHARE:
+1. Create a folder called "Member1_Module"
+2. Copy the REQUIRED files into it
+3. Send the folder to your team (email, USB, cloud)
+
+QUICK START FOR YOUR FRIENDS:
+1. pip install -r requirements.txt
+2. python mindmirror_final.py
+
+That's it!
